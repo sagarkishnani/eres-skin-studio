@@ -8,10 +8,26 @@
     "imageAlt": "Productos Eres Skin Studio"
   },
   "benefits": [
-    { "title": "Validado por expertas", "text": "Recomendado por nuestras skin coaches", "icon": "check" },
-    { "title": "Sin parabenos", "text": "Fórmula limpia y dermatológicamente probada", "icon": "drop" },
-    { "title": "Envío seguro", "text": "Lima Metropolitana en 48h.", "icon": "truck" },
-    { "title": "Asesoría experta", "text": "Resolvemos dudas por WhatsApp", "icon": "chat" }
+    {
+      "title": "Validado por expertas",
+      "text": "Recomendado por nuestras skin coaches",
+      "icon": "check"
+    },
+    {
+      "title": "Sin parabenos",
+      "text": "Fórmula limpia y dermatológicamente probada",
+      "icon": "drop"
+    },
+    {
+      "title": "Envío seguro",
+      "text": "Lima Metropolitana en 48h.",
+      "icon": "truck"
+    },
+    {
+      "title": "Asesoría experta",
+      "text": "Resolvemos dudas por WhatsApp",
+      "icon": "chat"
+    }
   ],
   "productPage": {
     "shippingNote": "Envío calculado al finalizar la compra.",
@@ -27,11 +43,19 @@
   "lowStockThreshold": 1,
   "discountBadgeStyle": "diagonal",
   "catalog": {
-    "visibleFilters": ["categoria", "marca", "piel"],
-    "mobileSortOptions": ["destacados", "mas-vendidos", "descuento"]
+    "visibleFilters": [
+      "categoria",
+      "marca",
+      "piel"
+    ],
+    "mobileSortOptions": [
+      "destacados",
+      "mas-vendidos",
+      "descuento"
+    ]
   },
   "seo": {
-    "title": "Tienda — ERES Skin Studio",
-    "description": "Limpiezas faciales, tratamientos faciales avanzados y depilación láser en Lima."
+    "title": "Tienda de skincare en Lima | ERES Skin Studio",
+    "description": "Compra skincare seleccionado y curado en ERES Skin Studio. Productos para el cuidado de la piel, hidratación y protección solar. Envíos en Lima y recojo en Miraflores."
   }
 }
