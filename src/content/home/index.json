@@ -11,7 +11,10 @@
         "focus": "50% 50%",
         "title": "Tu ritual, en casa",
         "text": "Marcas elegidas con criterio e ingredientes que cumplen, para tu rutina real.",
-        "cta": { "label": "Ver tienda", "url": "/productos" },
+        "cta": {
+          "label": "Ver tienda",
+          "url": "/productos"
+        },
         "scrim": 15
       },
       {
@@ -21,7 +24,10 @@
         "focus": "50% 50%",
         "title": "Eres única,\ntu piel también",
         "text": "Tratamientos faciales avanzados y depilación láser, con tecnología, ciencia y acompañamiento experto para tu piel.",
-        "cta": { "label": "Ver servicios", "url": "/servicios" }
+        "cta": {
+          "label": "Ver servicios",
+          "url": "/servicios"
+        }
       },
       {
         "image": "/uploads/home/hero-3.webp",
@@ -30,7 +36,10 @@
         "focus": "50% 50%",
         "title": "Conoce más\nde nosotras",
         "text": "Adriana Paradisi y su equipo te acompañan con honestidad, ciencia y cariño. Nuestra promesa: nunca venderte lo que no necesitas.",
-        "cta": { "label": "Conoce más", "url": "/nosotras" }
+        "cta": {
+          "label": "Conoce más",
+          "url": "/nosotras"
+        }
       }
     ]
   },
@@ -179,7 +188,7 @@
     "ctaLabel": "Háblanos por WhatsApp"
   },
   "seo": {
-    "title": "ERES Skin Studio",
-    "description": "Limpiezas faciales, tratamientos faciales avanzados y depilación láser en Lima."
+    "title": "ERES Skin Studio | Estética facial y depilación láser en Miraflores",
+    "description": "ERES Skin Studio, centro de estética no invasiva en Miraflores, Lima. Limpiezas faciales, rejuvenecimiento facial, depilación láser y tienda de skincare."
   }
 }
