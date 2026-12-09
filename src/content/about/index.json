@@ -62,11 +62,26 @@
     "ctaLabel": "Ver más en Instagram",
     "handle": "@eres.skinstudio",
     "images": [
-      { "src": "/uploads/home/svc-limpieza.webp", "position": "50% 40%" },
-      { "src": "/uploads/blog/blog-roller.jpg", "position": "62% 50%" },
-      { "src": "/uploads/home/svc-tratamiento.webp", "position": "50% 40%" },
-      { "src": "/uploads/blog/blog-oil.jpg", "position": "50% 50%" },
-      { "src": "/uploads/home/svc-depilacion.webp", "position": "50% 35%" }
+      {
+        "src": "/uploads/home/svc-limpieza.webp",
+        "position": "50% 40%"
+      },
+      {
+        "src": "/uploads/blog/blog-roller.jpg",
+        "position": "62% 50%"
+      },
+      {
+        "src": "/uploads/home/svc-tratamiento.webp",
+        "position": "50% 40%"
+      },
+      {
+        "src": "/uploads/blog/blog-oil.jpg",
+        "position": "50% 50%"
+      },
+      {
+        "src": "/uploads/home/svc-depilacion.webp",
+        "position": "50% 35%"
+      }
     ]
   },
   "firstVisit": {
@@ -77,7 +92,7 @@
     "ctaLabel": "Agendar ahora"
   },
   "seo": {
-    "title": "Nosotras — ERES Skin Studio",
-    "description": "Conoce a Adriana Paradisi y al equipo de skin coaches de Eres Skin Studio: tecnología, criterio y un cuidado de la piel profundamente personalizado en Lima."
+    "title": "Conoce a nuestro equipo de especialistas | ERES Skin Studio",
+    "description": "Conoce a Adriana Paradisi y al equipo de ERES Skin Studio, especialistas en estética no invasiva y cuidado personalizado de la piel en Miraflores, Lima."
   }
 }
